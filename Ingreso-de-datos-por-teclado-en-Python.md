@@ -24,16 +24,16 @@
 
 
 ## EJEMPLOS
-****1. 
+**1.** 
 
 ![image](https://user-images.githubusercontent.com/115649470/204113259-ea0d15b3-0be7-4b22-8edc-b9f4bd79a60a.png)
 
 
-****2.
+**2.**
 
 ![image](https://user-images.githubusercontent.com/115649470/204113322-3108778e-dcff-4caf-b95c-cf52fb781c4c.png)
 
-****3.
+**3.**
 
 ![image](https://user-images.githubusercontent.com/115649470/204113520-b072023b-0d7d-4536-b947-a41bc2ca9458.png)
 
